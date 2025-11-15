@@ -1,4 +1,4 @@
-# The web app code for the paper: Exploring the Effectiveness of Google Play Store’s Privacy Transparency Channels. 
+# The Supplementary Material and the web app code for the article: Exploring the Effectiveness of Google Play Store’s Privacy Transparency Channels. 
 
 Instructions:
 1. Download and install the MySQL Database.
