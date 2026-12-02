@@ -1,7 +1,8 @@
 # The Supplementary Material and the web app code for the article: Exploring the Effectiveness of Google Play Store’s Privacy Transparency Channels. 
 
 ## The Supplementary Material:
-The [Supplementary Material](https://github.com/AndyXiang945/privacy_channels/blob/main/Supplementary%20Material.pdf) for the article: Exploring the Effectiveness of Google Play Store’s Privacy Transparency Channels. 
+The [Supplementary Material](https://github.com/AndyXiang945/privacy_channels/blob/main/Supplementary%20Material.pdf) for the [article](https://academic.oup.com/cybersecurity/article/12/1/tyag036/9176393) (Exploring the Effectiveness of Google Play Store’s Privacy Transparency Channels) published in the Journal of Cybersecurity, Volume 12, Issue 1, 2026. 
+
 
 ## The web app code:
 The instruction for the web application code for the article: Exploring the Effectiveness of Google Play Store’s Privacy Transparency Channels.
